@@ -6,3 +6,5 @@ Pendiente:
 - Permisos. Como se gestiona. poco permiso y nos pulen a spam.
 
 Prueba de modificación con el usuario de Github.
+
+## Prueba de colaboración

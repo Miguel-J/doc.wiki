@@ -7,4 +7,4 @@ Pendiente:
 
 Prueba de modificación con el usuario de Github.
 
-## Prueba de colaboración
+### Prueba colaboración

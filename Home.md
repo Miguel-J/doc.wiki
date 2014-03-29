@@ -4,3 +4,5 @@ Pendiente:
 - Imágenes.Solo permite enlazar.
 - Como se controlan los permisos..
 - Permisos. Como se gestiona. poco permiso y nos pulen a spam.
+
+Prueba de modificación con el usuario de Github.

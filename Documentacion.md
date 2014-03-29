@@ -1,0 +1,1 @@
+Esta pagina es una prueba de concepto para explorar el uso de wiki dentro de github como base a la documentación 

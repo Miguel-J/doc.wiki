@@ -3,4 +3,4 @@ Esta pagina es una prueba de concepto para explorar el uso de wiki dentro de git
 Pendiente:
 - Imágenes.Solo permite enlazar.
 - Como se controlan los permisos..
-- Permisos. Como se gestiona. poco permiso y nos pulen a spam
+- Permisos. Como se gestiona. poco permiso y nos pulen a spam.

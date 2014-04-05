@@ -1,4 +1,4 @@
-El objetivo de este manual es que el usuario de Eneboo Standard pueda extraer el máximo rendimiento a su aplicación.
+El objetivo de este manual es que el usuario de Eneboo Standard pueda extraer el máximo partido a su aplicación.
 
 
 Qué es Eneboo Standard

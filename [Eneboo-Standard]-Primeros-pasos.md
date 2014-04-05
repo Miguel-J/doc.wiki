@@ -42,7 +42,7 @@ De momento no hay instalador automático para Mac.
     * Controlador: PosgtreSQL
     * Servidor: localhost
     * Puerto: 5432
-    ![Pantalla de conexión](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/btn_insertar_registro.png)
+    ![Pantalla de conexión](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/conectar.png)
 5. Pulsar el botón _Conectar_. Se mostrará un mensaje con el texto _La base de datos standard no existe ¿Quiere crearla?_. Pulsar _Sí_.
 6. Se iniciará el programa y se mostrará el entorno Eneboo. En el área de _Módulos_ de la parte izquierda, abrir la opción _Sistema -> Administración -> Cargar Paquete de módulos_.
 7. Localizar el archivo standard.eneboopkg y pulsar _Abrir_. Cuando finalice la carga, Eneboo Standard estará listo para empezar a trabajar.

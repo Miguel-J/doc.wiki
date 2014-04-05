@@ -196,83 +196,75 @@ Para poder sacar el máximo partido a Eneboo hay que conocer perfectamente cómo
 
 A continuación se detalla el efecto que producen las líneas de cada documento sobre el stock.
 
-==================  ======================= =================== =======================
-Documento           Efecto sobre el stock   Documento           Efecto sobre el stock
-==================  ======================= =================== =======================
-Ofertas de venta    No afecta stock         Ofertas de compra   No afecta a stock
-Pedidos de venta    No afecta stock         Pedidos de compra   No afecta a stock
-Albaranes de venta  Disminuye stock         Albaranes de compra Aumenta stock
-Facturas de venta   Disminuye stock         Facturas de compra  Aumenta stock
-==================  ======================= =================== =======================
+Documento          |Efecto sobre el stock  |Documento          |Efecto sobre el stock
+-------------------|-----------------------|-------------------|-------------------------
+Ofertas de venta   |No afecta stock        |Ofertas de compra  |No afecta a stock
+Pedidos de venta   |No afecta stock        |Pedidos de compra  |No afecta a stock
+Albaranes de venta |Disminuye stock        |Albaranes de compra|Aumenta stock
+Facturas de venta  |Disminuye stock        |Facturas de compra |Aumenta stock
 
 El stock de un almacén no puede modificarse en la ficha del artículo, sino que debe producirse un movimiento en cualquiera de los documentos especificados. Por ejemplo, en el caso de que sea necesario, porque el stock no cuadra con el stock real, se realiza una regularización.
 
-Datos Generales
-""""""""""""""""""""
+## Datos Generales
 
 Antes de nada debemos definir el IVA que se aplica por defecto para los artículos en los distintos procesos (ventas o compras).
 
-.. figure:: https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_datos_generales_almacen.png
-   :width: 800 px
+![Editar datos generales de almacén](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_datos_generales_almacen.png)
 
-Artículos
-"""""""""""""
+## Artículos
 
-Para acceder a la gestión de artículos haremos doble clic en la opción de menú *Área de facturación -> Almacén -> Artículos*. En este apartado aparece la relación de artículos que hemos dado de alta. Al igual que en cualquier lista de datos podemos crear un artículo nuevo, modificar, borrar, ver, duplicar, etc., como se ha explicado para los Clientes_.
+Para acceder a la gestión de artículos haremos doble clic en la opción de menú _Área de facturación -> Almacén -> Artículos_. En este apartado aparece la relación de artículos que hemos dado de alta. Al igual que en cualquier lista de datos podemos crear un artículo nuevo, modificar, borrar, ver, duplicar, etc., como se ha explicado para los [Clientes](#clientes).
 
 La ficha de artículo es como se muestra a continuación.
 
-.. figure:: https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_articulos.png
-   :width: 800 px
+![Editar artículos](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_articulos.png)
 
-En el cuadro de *Referencia* indicamos la referencia o código del artículo y a continuación la descripción.
+En el cuadro de _Referencia_ indicamos la referencia o código del artículo y a continuación la descripción.
 
-Tenemos varias pestañas: *General*, *Venta*, *Compra*, *Stocks*, *Agentes*, y *Contabilidad*.
+Tenemos varias pestañas: _General_, _Venta_, _Compra_, _Stocks_, _Agentes_, y _Contabilidad_.
 
-**General**
+### General
 
-Aquí indicamos la *Familia* a la que pertenece, en el caso de que pertenezca a alguna. La clasificación de los artículos en familias puede resultar muy útil para generar listados de artículos de cualquier tipo.
+Aquí indicamos la _Familia_ a la que pertenece, en el caso de que pertenezca a alguna. La clasificación de los artículos en familias puede resultar muy útil para generar listados de artículos de cualquier tipo.
 
-Si el artículo no necesita cotrol de stock, como por ejemplo las horas de trabajo, marcamos la casilla de *Sin stock*. De esta manera cada vez que hagamos un albarán, no descontará stock de este artículo.
+Si el artículo no necesita cotrol de stock, como por ejemplo las horas de trabajo, marcamos la casilla de _Sin stock_. De esta manera cada vez que hagamos un albarán, no descontará stock de este artículo.
 
-También podemos indicar si este artículo *Se compra* o *Se vende*. Al marcar cada una de las opciones se habilita o deshabilita la pestaña correspondiente.
+También podemos indicar si este artículo _Se compra_ o _Se vende_. Al marcar cada una de las opciones se habilita o deshabilita la pestaña correspondiente.
 
 Podemos añadir una imagen a partir de un archivo.
 
-El campo *Código de barras* se utiliza si se usa un lector de códigos de barras.
+El campo _Código de barras_ se utiliza si se usa un lector de códigos de barras.
 
-Y en el apartado *Observaciones* podemos indicar cualquier anotación sobre este artículo.
+Y en el apartado _Observaciones_ podemos indicar cualquier anotación sobre este artículo.
 
-**Venta**
+### Venta
 
 En esta pestaña indicaremos el precio de venta del artículo. En caso de necesitar varios precios de venta, por ejemplo tarifas de distribuidor, de grandes almacenes, clientes finales, etc. utilizaremos las tarifas. Si tenemos tarifas creadas, al pinchar en *Generar precios* nos aparecerán los distintos precios.
 
 También especificaremos el tipo de IVA de este artículo.
 
-**Compra**
+### Compra
 
 En esta pestaña vamos a indicar los proveedores que suministran este artículo y el precio de coste de 
 cada uno de ellos.
 
-**Stocks**
+### Stocks
 
-Aquí indicaremos el stock mínimo y máximo. También podemos marcar *Permitir ventas sin stock* para que, en el caso de que no tengamos stock, podamos hacer un albarán o factura.
+Aquí indicaremos el stock mínimo y máximo. También podemos marcar _Permitir ventas sin stock_ para que, en el caso de que no tengamos stock, podamos hacer un albarán o factura.
 
-A veces, sucede que la cantidad almacenada puede variar por razones diferentes a las compras o ventas. Hay unidades de mercancía que se rompen, se pierden, se estropean, etc. Entonces, hay una posibilidad de que el stock registrado en las bases de datos no coincida con el stock real depositado en los almacenes. Por tanto, es conveniente que periódicamente el usuario ajuste el stock que tenemos grabado en Eneboo. Esto lo podemos hacer desde la misma ficha del artículo o bien en el apartado *Regularización de stocks*.
+A veces, sucede que la cantidad almacenada puede variar por razones diferentes a las compras o ventas. Hay unidades de mercancía que se rompen, se pierden, se estropean, etc. Entonces, hay una posibilidad de que el stock registrado en las bases de datos no coincida con el stock real depositado en los almacenes. Por tanto, es conveniente que periódicamente el usuario ajuste el stock que tenemos grabado en Eneboo. Esto lo podemos hacer desde la misma ficha del artículo o bien en el apartado _Regularización de stocks_.
 
-**Agentes**
+### Agentes
 
 En caso de trabajar con agentes comerciales, se introducen y podemos indicar la comisión a la que estará sujeta la venta de este artículo.
 
-.. figure:: https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_articulos_agentes.png
-   :width: 800 px
+![Editar artículos de agentes](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_articulos_agentes.png)
 
-**Contabilidad**
+### Contabilidad
 
-En este apartado podemos especificar la *Subcuenta de compras*, la *Subcuenta de ventas* y el *IRPF de Compras*.
+En este apartado podemos especificar la _Subcuenta de compras_, la _Subcuenta de ventas_ y el _IRPF de Compras_.
 
-Tesorería
------------------------------------
+# Tesorería
 
-Informes
------------------------------------
+
+# Informes

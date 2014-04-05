@@ -1,3 +1,3 @@
-[Enlace 1](http://www.klo.es)
+[Primeros pasos]([Eneboo Standard] Primeros pasos)
 
 [Enlace 2](http://www.lamanchuela.net)

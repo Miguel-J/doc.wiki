@@ -14,11 +14,11 @@ En este área se gestiona todo lo que tiene que ver con procesos de compra y de 
 Dentro de este apartado se introduce la información referente a su empresa, para ser utilizada posteriormente en los listados o documentos.
 Se diferencian tres pestañas: _General_, _Valores por defecto_ y _Configuración local_.
 
-![Editar empresa](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_empresa.png)
+![Editar empresa](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_empresa.png)
    
 En la pestaña _General_ vamos introduciendo los datos de la empresa; cabe destacar el campo _Ejercicio_, es necesario relacionar la empresa con un ejercicio fiscal para que pueda llevarse la contabilidad. Si este ejercicio está creado bastará con pulsar sobre el botón y asignarlo, de lo contrario al pulsar sobre el botón tendrá que crearse el ejercicio de la siguiente forma:
 
-![Editar ejercicios fiscales](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_ejercicios_fiscales.png)
+![Editar ejercicios fiscales](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_ejercicios_fiscales.png)
    
 Lo más importante a tener en cuenta en la creación del ejercicio fiscal es la fecha de inicio y la fecha de fin (duración del año contable). Después indicamos la serie de los documentos. Esta serie delimita el código numérico por el que comenzarán a contar los informes (tanto de compras como de ventas) de cada año fiscal.
 
@@ -32,7 +32,7 @@ Aquí vamos a introducir todos los datos relacionados con los clientes de la emp
 
 A continuación como ejemplo se verá el diseño de una ficha de un cliente. Seleccionamos el menú _Área de Facturación → Principal → Clientes_ (doble clic).
 
-![Máster clientes](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/master_clientes.png)
+![Máster clientes](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/master_clientes.png)
 
 La parte superior muestra los botones disponibles que se detallan a continuación:
 
@@ -44,7 +44,7 @@ La parte superior muestra los botones disponibles que se detallan a continuació
 
 A continuación se detalla paso a paso cómo se realiza la entrada de una ficha de un cliente.
 
-![Editar clientes](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_clientes.png)
+![Editar clientes](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_clientes.png)
 
 Las casillas con asterisco (*) se deben de rellenar obligatoriamente.
 
@@ -66,7 +66,7 @@ IVA, etc... Con estos datos y los días de pago, Eneboo calcula la fecha de los 
 
 Si hay algún tipo de descuento que se le realice al cliente específicamente y que se aplique a todas las ventas que se le realicen también es en esta pestaña donde se configura.
 
-![Editar pestaña Comercial de Clientes](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_clientes_comercial.png)
+![Editar pestaña Comercial de Clientes](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_clientes_comercial.png)
 
 ### Direcciones
 
@@ -105,7 +105,7 @@ La gestión de proveedores (insertar, modificar, eliminar, etc.) se hace de igua
 
 A continuación se muestra una ficha de proveedor.
 
-![Editar proveedores](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_proveedores.png)
+![Editar proveedores](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_proveedores.png)
 
 ## Ejercicios fiscales
 
@@ -123,7 +123,7 @@ La numeración de los documentos (presupuestos, pedidos, albaranes y facturas) d
 
 Se detallan e introducen los diferentes tipos de impuestos a los que está sujeta nuestra empresa. Así tendremos, por ejemplo, los distintos tipos de IVA para poder aplicarlos de forma automática cada vez que se requieran.
 
-![Editar series de facturación](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_series_facturacion.png)
+![Editar series de facturación](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_series_facturacion.png)
    
 ## Cuentas Bancarias
 
@@ -133,19 +133,19 @@ En este apartado se introducen las diferentes cuentas bancarias pertenecientes a
 
 En la aplicación ya están cargados los principales bancos. Tan sólo habrá que introducir los bancos que no se muestren en dicho listado en caso de requerirlos.
 
-![Editar bancos](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_bancos.png)
+![Editar bancos](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_bancos.png)
    
 ## Descuentos
 
 Se podrán crear todo tipo de descuentos que queramos aplicar a cada cliente. Los iremos introduciendo a través de este sencillo formulario.
 
-![Editar descuentos](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_descuentos.png)
+![Editar descuentos](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_descuentos.png)
    
 ## Formas de pago
 
 Dependiendo de las diferentes formas de pago que acepte nuestra empresa, en este apartado serán creadas dichas formas de pago.
 
-![Editar formas de pago](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_formas_pago.png)
+![Editar formas de pago](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_formas_pago.png)
    
 ## Tipos de rappel
 
@@ -165,7 +165,7 @@ En el campo _Identificador_ indicaremos el nombre con el que accederá dicho usu
 
 Si la empresa dispone de distintos departamentos y se quiere llevar un control de ellos, se pueden dar de alta tantos departamentos sean necesarios. La forma de introducirlos es muy sencilla.
 
-![Editar departamentos](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_departamentos.png)
+![Editar departamentos](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_departamentos.png)
 
 El código se asigna por defecto o también le podemos asignar otro distinto. Después introducimos el nombre del departamento.
 
@@ -175,7 +175,7 @@ Un grupo de clientes sirve para asignar una tarifa específica sobre los precios
 
 Para asignar un cliente a un grupo de clientes lo haremos desde su ficha.
 
-![Editar grupos de clientes](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_grupos_clientes.png)
+![Editar grupos de clientes](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_grupos_clientes.png)
 
 Los precios especiales dependerán de la tarifa que asignemos. Para crear tarifas Ver apartado _Almacén –> Tarifas_.
 
@@ -209,7 +209,7 @@ El stock de un almacén no puede modificarse en la ficha del artículo, sino que
 
 Antes de nada debemos definir el IVA que se aplica por defecto para los artículos en los distintos procesos (ventas o compras).
 
-![Editar datos generales de almacén](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_datos_generales_almacen.png)
+![Editar datos generales de almacén](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_datos_generales_almacen.png)
 
 ## Artículos
 
@@ -217,7 +217,7 @@ Para acceder a la gestión de artículos haremos doble clic en la opción de men
 
 La ficha de artículo es como se muestra a continuación.
 
-![Editar artículos](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_articulos.png)
+![Editar artículos](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_articulos.png)
 
 En el cuadro de _Referencia_ indicamos la referencia o código del artículo y a continuación la descripción.
 
@@ -258,7 +258,7 @@ A veces, sucede que la cantidad almacenada puede variar por razones diferentes a
 
 En caso de trabajar con agentes comerciales, se introducen y podemos indicar la comisión a la que estará sujeta la venta de este artículo.
 
-![Editar artículos de agentes](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_articulos_agentes.png)
+![Editar artículos de agentes](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_articulos_agentes.png)
 
 ### Contabilidad
 

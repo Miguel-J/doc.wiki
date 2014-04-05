@@ -1,8 +1,6 @@
-Instalación
--------------------
+# Instalación
 
-Instalador automático
-""""""""""""""""""""""""""
+## Instalador automático
 
 Este instalador permite que en pocos minutos Eneboo Standard esté listo para trabajar. El instalador realiza las siguientes tareas de forma automática:
 
@@ -10,19 +8,18 @@ Este instalador permite que en pocos minutos Eneboo Standard esté listo para tr
 * Instala el gestor de bases de datos PostgreSQL con la configuración por defecto.
 * Carga los módulos y extensiones del proyecto Eneboo Standard.
     
-Se puede descargar en el apartado `Versiones Estables`_ del área de descarga de Eneboo. Buscaremos el *Windows Installer Quick* que mejor se adapte a nuestras necesidades (Windows o Linux, 32 ó 64 bits).
+Se puede descargar en el apartado [Versiones Estables](http://www.eneboo.org/site/stable) del área de descarga de Eneboo. Buscaremos el _Windows Installer Quick_ que mejor se adapte a nuestras necesidades (Windows o Linux, 32 ó 64 bits).
 
 De momento no hay instalador automático para Mac.
 
-Instalación manual
-"""""""""""""""""""""""""
+## Instalación manual
 
-**Macintosh**
+### Macintosh
 
-#. Descargar y descomprimir el `motor de Eneboo para Mac OS X <http://eneboo.com/pub/eneboo/builds/v2.4.0/eneboo-v2.4.0-alpha5-mac32.zip>`_ (sólo para 32 bits).
-#. Descargar e instalar el gestor de bases de datos PostgreSQL (recomendamos la versión 8.4) para Mac del `área de descarga de PostgreSQL`_. La instalación solicitará un usuario y una contraseña de administrador de la base de datos que conviene anotar, ya que serán necesarios más adelante.
-#. Descargar el `paquete de Eneboo Standard`_.
-#. `Cargar el paquete de Eneboo Standard`_.
+1. Descargar y descomprimir el [motor de Eneboo para Mac OS X] (http://eneboo.com/pub/eneboo/builds/v2.4.0/eneboo-v2.4.0-alpha5-mac32.zip) (sólo para 32 bits).
+2. Descargar e instalar el gestor de bases de datos PostgreSQL (recomendamos la versión 8.4) para Mac del [área de descarga de PostgreSQL](http://www.enterprisedb.com/products-services-training/pgdownload). La instalación solicitará un usuario y una contraseña de administrador de la base de datos que conviene anotar, ya que serán necesarios más adelante.
+3. Descargar el [paquete de Eneboo Standard](http://www.eneboo.com/pub/contrib/standard-modules/standard.eneboopkg).
+4. `Cargar el paquete de Eneboo Standard`_.
     
 **Linux**
 
@@ -32,8 +29,7 @@ Instalación manual
 #. `Cargar el paquete de Eneboo Standard`_.
 
 
-Cargar el paquete de Eneboo Standard
-"""""""""""""""""""""""""""""""""""""""""
+## Cargar el paquete de Eneboo Standard
 
 #. Abrir Eneboo. Aparecerá la pantalla *Conectar*.
 #. Rellenar los campos con los siguientes valores:

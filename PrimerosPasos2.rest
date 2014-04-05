@@ -53,7 +53,7 @@ Cargar el paquete de Eneboo Standard
         * Servidor: localhost
         * Puerto: 5432
         
-       .. figure:: images/conectar.png
+       .. figure:: https://raw.githubusercontent.com/eneboo/doc/master/standard/images/btn_insertar_registro.png
            
            Pantalla *Conectar*
            
@@ -77,7 +77,7 @@ Entorno Eneboo
 
 El entorno de trabajo Eneboo consiste en un *menú de opciones* situado a la izquierda y un *área de datos* situado a la derecha.
 
-.. figure:: images/entorno.png
+.. figure:: https://raw.githubusercontent.com/eneboo/doc/master/standard/images/entorno.png
    :width: 800 px
    
    El entorno Eneboo.
@@ -98,20 +98,20 @@ En esta sección veremos cómo crear una factura de venta para un cliente en uno
 
 #. Hacemos doble clic en la opción de menú *Area de Facturación -> Facturación -> Facturas* (el icono verde).
 #. Pulsamos en el botón *Insertar registro (A)*.
-    .. figure:: images/btn_insertar_registro.png
+    .. figure:: https://raw.githubusercontent.com/eneboo/doc/master/standard/images/btn_insertar_registro.png
 #. Para seleccionar un cliente, pulsamos el botón con el icono de la lupa que hay a la derecha de *Cliente*. Aparecerá la lista de clientes. Pulsamos de nuevo *Insertar registro (A)*. Aparecerá una ficha de cliente vacía.
 #. Rellenamos al menos los campos obligatorios (marcados con asterisco).
 #. Para rellenar la dirección de facturación, pulsamos el botón *Insertar*, rellenamos los campos y pulsamos el botón *Aceptar los cambios y cerrar formulario (F10)* (el que está en la parte inferior derecha de la pantalla con un icono de un aspa verde).
-    .. figure:: images/editar_direcciones_clientes.png
+    .. figure:: https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_direcciones_clientes.png
 #. Para meter cada línea de factura pulsamos el botón *Insertar registro (A)* que parece bajo la etiqueta *Líneas*. Podemos insertar nuevas líneas seleccionando un artículo previamente creado o sin seleccionar artículo. En este apartado usaremos la segunda forma por ser más inmediata.
 #. Rellenamos el campo *Descripción* con una línea o más líneas de texto.
 #. Seleccionamos el tipo de *I.V.A.* pulsando el botón de la lupa que hay junto a esa etiqueta.
 #. Rellenamos *Cantidad* y *Precio unidad*. El campo *Importe* será calculado de forma automática.
-    .. figure:: images/editar_lineas_facturas_clientes.png
+    .. figure:: https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_lineas_facturas_clientes.png
 #. Pulsamos el botón *Aceptar los cambios y cerrar formulario (F10)*.
 #. Repetimos los pasos anteriores para insertar nuevas líneas tantas veces como deseemos.
 #. Imprimimos la factura pulsando el botón *Imprimir tabla (I)*.
-    .. figure:: images/impresion_factura_cliente.png
+    .. figure:: https://raw.githubusercontent.com/eneboo/doc/master/standard/images/impresion_factura_cliente.png
 
 
 

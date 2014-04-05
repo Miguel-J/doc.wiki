@@ -30,7 +30,7 @@ De momento no hay instalador automático para Mac.
 
 
 ## Cargar el paquete de Eneboo Standard
-![Pantalla de conexión](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/conectar.png)
+![Pantalla de conexión](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/conectar.png)
 
 1. Abrir Eneboo. Aparecerá la pantalla _Conectar_.
 1. Rellenar los campos con los siguientes valores:
@@ -59,7 +59,7 @@ De momento no hay instalador automático para Mac.
 
 El entorno de trabajo Eneboo consiste en un _menú de opciones_ situado a la izquierda y un _área de datos_ situado a la derecha.
 
-![Entorno Eneboo](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/entorno.png)
+![Entorno Eneboo](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/entorno.png)
 
 ## El menú de opciones
 
@@ -73,20 +73,20 @@ En esta sección veremos cómo crear una factura de venta para un cliente en uno
 
 1. Hacemos doble clic en la opción de menú _Area de Facturación -> Facturación -> Facturas_ (el icono verde).
 1. Pulsamos en el botón _Insertar registro (A)_.
-![Botón insertar registro](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/btn_insertar_registro.png)
+![Botón insertar registro](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/btn_insertar_registro.png)
 1. Para seleccionar un cliente, pulsamos el botón con el icono de la lupa que hay a la derecha de _Cliente_. Aparecerá la lista de clientes. Pulsamos de nuevo _Insertar registro (A)_. Aparecerá una ficha de cliente vacía.
 1. Rellenamos al menos los campos obligatorios (marcados con asterisco).
 1. Para rellenar la dirección de facturación, pulsamos el botón _Insertar_, rellenamos los campos y pulsamos el botón _Aceptar los cambios y cerrar formulario (F10)_ (el que está en la parte inferior derecha de la pantalla con un icono de un aspa verde).
-![Editar direcciones de clientes](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_direcciones_clientes.png)
+![Editar direcciones de clientes](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_direcciones_clientes.png)
 1. Para meter cada línea de factura pulsamos el botón _Insertar registro (A)_ que parece bajo la etiqueta _Líneas_. Podemos insertar nuevas líneas seleccionando un artículo previamente creado o sin seleccionar artículo. En este apartado usaremos la segunda forma por ser más inmediata.
 1. Rellenamos el campo _Descripción_ con una línea o más líneas de texto.
 1. Seleccionamos el tipo de _I.V.A._ pulsando el botón de la lupa que hay junto a esa etiqueta.
 1. Rellenamos _Cantidad_ y _Precio unidad_. El campo _Importe_ será calculado de forma automática.
-![Editar líneas de facturas de clientes](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_lineas_facturas_clientes.png)
+![Editar líneas de facturas de clientes](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/editar_lineas_facturas_clientes.png)
 1. Pulsamos el botón _Aceptar los cambios y cerrar formulario (F10)_.
 1. Repetimos los pasos anteriores para insertar nuevas líneas tantas veces como deseemos.
 1. Imprimimos la factura pulsando el botón _Imprimir tabla (I)_.
-![Impresión de factura de cliente](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/impresion_factura_cliente.png)
+![Impresión de factura de cliente](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/impresion_factura_cliente.png)
 
 
 # Cómo introducir una factura de compra
@@ -95,7 +95,7 @@ Veremos cómo introducir una factura de compra.
 
 1. Hacemos doble clic en la opción de menú *Area de Facturación -> Facturación -> Facturas* (el icono rosa, el que está más abajo de los dos).
 1. Pulsamos en el botón *Insertar registro (A)*.
-![Botón de instertar registro](https://raw.githubusercontent.com/eneboo/doc/master/standard/images/btn_insertar_registro.png)
+![Botón de instertar registro](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/btn_insertar_registro.png)
 1. Para seleccionar un proveedor, pulsamos el botón con el icono de la lupa que hay a la derecha de _Proveedor_. Aparecerá la lista de proveedores. Pulsamos de nuevo _Insertar registro (A)_. Aparecerá una ficha de proveedor vacía.
 1. Rellenamos al menos los campos obligatorios (marcados con asterisco).
 1. Para rellenar la dirección de facturación, pulsamos el botón _Insertar_, rellenamos los campos y pulsamos el botón _Aceptar los cambios y cerrar formulario (F10)_ (el que está en la parte inferior derecha de la pantalla con un icono de un aspa verde).

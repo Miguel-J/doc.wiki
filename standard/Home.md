@@ -1,0 +1,15 @@
+(Esta estructura es provisional, indica en el grupo si te gusta otro enfoque)
+- Instalacion
+ - ImportarDatos
+- PrimerosPasos
+ - InformacionDeEmpresa
+ - Almacen
+ - Pedido
+ - Albaran
+ - Factura
+ - Pagos
+- Personalizacion
+ - ModificarFacturaCliente 
+ - AñadirPaqueteEneboo
+ - CompilarCodigoFuente
+ - [EnebooTools](EnebooTools)

@@ -6,7 +6,7 @@ Eneboo Standard es software de gestión especialmente diseñado para para la ges
 
 Eneboo nació como un fork de [AbanQ](http://www.abanq.org) 2.4 desarrollado de forma colaborativa. Entre otras características, ya desde el inicio el proyecto contó con un sistema de mezclas de código y eliminó el uso de binarios firmados digitalmente.
 
-Eneboo está diseñado principalmente para trabajar sobre la base de datos [PostgreSQL](http://www.postgresql.org/) como base de datos, aunque	permite otros controladores (como [MySQL](http://www.mysql.com) o [SQLite](http://www.mysql.com)).
+Eneboo está diseñado principalmente para trabajar sobre la base de datos [PostgreSQL](http://www.postgresql.org/) como base de datos, aunque	permite otros controladores (como [MySQL](http://www.mysql.com) o [SQLite](http://www.sqlite.org/)).
 
 
 # ¿Por qué algunos capítulos del manual están incompletos?

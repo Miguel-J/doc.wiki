@@ -74,7 +74,7 @@ IVA, etc... Con estos datos y los días de pago, Eneboo calcula la fecha de los 
 
 Si hay algún tipo de descuento que se le realice al cliente específicamente y que se aplique a todas las ventas que se le realicen también es en esta pestaña donde se configura.
 
-.. figure:: images/editar_clientes_comercial.png
+.. figure:: https://raw.githubusercontent.com/eneboo/doc/master/standard/images/editar_clientes_comercial.png
    :width: 800 px
 
 **Direcciones**

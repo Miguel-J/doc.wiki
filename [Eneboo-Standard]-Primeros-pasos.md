@@ -19,7 +19,7 @@ De momento no hay instalador automático para Mac.
 1. Descargar y descomprimir el [motor de Eneboo para Mac OS X] (http://eneboo.com/pub/eneboo/builds/v2.4.0/eneboo-v2.4.0-alpha5-mac32.zip) (sólo para 32 bits).
 2. Descargar e instalar el gestor de bases de datos PostgreSQL (recomendamos la versión 8.4) para Mac del [área de descarga de PostgreSQL](http://www.enterprisedb.com/products-services-training/pgdownload). La instalación solicitará un usuario y una contraseña de administrador de la base de datos que conviene anotar, ya que serán necesarios más adelante.
 3. Descargar el [paquete de Eneboo Standard](http://www.eneboo.com/pub/contrib/standard-modules/standard.eneboopkg).
-4. [Cargar el paquete de Eneboo Standard](cargar-el-paquete-de-eneboo-standard).
+4. [Cargar el paquete de Eneboo Standard](#cargar-el-paquete-de-eneboo-standard).
     
 ### Linux
 

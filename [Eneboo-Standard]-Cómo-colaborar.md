@@ -40,6 +40,9 @@ Para conseguir que el manual, editado por muchos colaboradores, tenga una aparie
 
 1. Los elementos propios de la aplicación, como nombres de campos o botones, deberán ir en cursiva para distinguirlos mejor. Durante la edición el texto se verá como se muestra en el siguiente ejemplo:
 `Para crear una nueva factura pulse el botón *Insertar registro*.`
-1. Los nombres de las páginas irán precedidos siempre por el texto `[Eneboo Standard]`. Esto se hace así para poder ver en el listado de páginas del wiki todas las páginas que se refieren a un mismo tema de forma agrupada, ya que el wiki no muestra carpetas.
+1. Los nombres de las páginas irán precedidos siempre por el texto `[Eneboo Standard]`. Esto se hace así para poder ver en el listado de páginas del wiki todas las que se refieren a un mismo tema de forma agrupada, ya que el wiki no muestra carpetas.
 
-# Algunos temas un pelín más complicados
+# El índice
+En la parte superior derecha de cada página verás un índice que nos permite acceder directamente a cada una de ellas. Este índice no se genera de forma automática, sino que hay que editarlo.
+
+Podemos hacerlo cuando pulsamos el botón _Edit Page_.

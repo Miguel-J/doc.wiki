@@ -1,6 +1,6 @@
 # Qué es Eneboo Standard
 
-Eneboo Standard es un software de gestión especialmente diseñado para para la gestión de [pymes](http://es.wikipedia.org/wiki/Peque%C3%B1a_y_mediana_empresa). Se trata de un [ERP](http://es.wikipedia.org/wiki/Planificaci%C3%B3n_de_recursos_empresariales) que integra funciones de gestión, facturación y contabilidad.
+Eneboo Standard es un software para para la gestión de [pymes](http://es.wikipedia.org/wiki/Peque%C3%B1a_y_mediana_empresa). Se trata de un [ERP](http://es.wikipedia.org/wiki/Planificaci%C3%B3n_de_recursos_empresariales) que integra funciones de gestión, facturación y contabilidad.
 
 [Eneboo](http://www.eneboo.org) es lo que llamamos el motor, es decir, el programa base, y el proyecto Standard es un conjunto de funcionalidades que cubre la mayor parte de las necesidades de gestión de una pyme. Se trata de un [software libre](http://es.wikipedia.org/wiki/Software_libre) y gratuito. El software libre cuenta con interesantes [ventajas](http://es.wikipedia.org/wiki/Software_libre#Ventajas_del_software_libre) en comparación con el [software propietario](http://es.wikipedia.org/wiki/Software_propietario).
 

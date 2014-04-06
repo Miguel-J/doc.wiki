@@ -26,7 +26,7 @@ De momento no hay instalador automático para Mac.
 1. Descargar y descomprimir el motor de Eneboo para Linux en el apartado [Versiones Estables](http://www.eneboo.org/site/stable). Buscaremos el _Build dbAdmin Linux_ de 32 o 64 bits.
 2. Descargar e instalar el gestor de bases de datos PostgreSQL (recomendamos la versión 8.4) para Linux del [área de descarga de PostgreSQL](http://www.enterprisedb.com/products-services-training/pgdownload). La instalación solicitará un usuario y una contraseña de administrador de la base de datos que conviene anotar, ya que serán necesarios más adelante.
 3. Descargar el [paquete de Eneboo Standard](http://www.eneboo.com/pub/contrib/standard-modules/standard.eneboopkg).
-4. [Cargar el paquete de Eneboo Standard](#cargar-el-paquete-eneboo-standard).
+4. [Cargar el paquete de Eneboo Standard](#cargar-el-paquete-de-eneboo-standard).
 
 
 ## Cargar el paquete de Eneboo Standard

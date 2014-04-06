@@ -1,15 +1,15 @@
-(Esta estructura es provisional, indica en el grupo si te gusta otro enfoque)
-- Instalacion
- - ImportarDatos
-- PrimerosPasos
- - InformacionDeEmpresa
- - Almacen
- - Pedido
- - Albaran
- - Factura
- - Pagos
-- Personalizacion
- - ModificarFacturaCliente 
- - AñadirPaqueteEneboo
- - CompilarCodigoFuente
- - [EnebooTools](EnebooTools)
+Bienvenido al wiki de documentación de la [Comunidad Eneboo](http://www.eneboo.org). Éstos son los temas que tratamos:
+
+# Eneboo Standard
+* [Introducción]([Eneboo Standard] Introducción)
+* [Instalación]([Eneboo Standard] Instalación)
+* [Primeros pasos]([Eneboo Standard] Primeros pasos)
+* [Área de facturación]([Eneboo Standard] Área de facturación)
+* [Área financiera]([Eneboo Standard] Área financiera)
+* [Área de sistema]([Eneboo Standard] Área de sistema)
+* [Cómo colaborar]([Eneboo Standard] Cómo colaborar)
+
+# Área técnica
+* Modificación de informes (Jasper Reports)
+* Compilar código fuente
+* [EnebooTools](EnebooTools)

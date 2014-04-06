@@ -11,7 +11,7 @@ Eneboo está diseñado principalmente para trabajar sobre la base de datos [Post
 
 # ¿Por qué algunos capítulos del manual están incompletos?
 
-El manual se encuentra en proceso de desarrollo, por lo que algunas partes pueden aparecer incompletas. Si deseas colaborar en su edición mira [aquí]([Eneboo Standard]Cómo colaborar) cómo hacerlo. El proyecto Eneboo es llevado a cabo por voluntarios. Cualquier ayuda es bienvenida.
+El manual se encuentra en proceso de desarrollo, por lo que algunas partes pueden aparecer incompletas. Si deseas colaborar en su edición mira [aquí]([Eneboo Standard] Cómo colaborar) cómo hacerlo. El proyecto Eneboo es llevado a cabo por voluntarios. Cualquier ayuda es bienvenida.
 
 
 # Licencia

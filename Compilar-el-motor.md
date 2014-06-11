@@ -1,4 +1,4 @@
-Compilar el programa
+Compilar el motor
 =================================================
 
 Para compilar es necesario hacerlo desde Linux, incluso para producir 

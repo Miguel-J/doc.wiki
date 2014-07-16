@@ -12,7 +12,7 @@ Cada capítulo del manual se escribe en una página distinta. Con los botones _E
 Siempre utilizaremos el modo de edición (_Edit mode_) _Markdown_, el que usa el wiki por defecto.
 
 ## La barra de botones de edición
-Al crear o editar una página nos aparecerá una barra de botones de edición.(en chrome, no en iexplorer)
+Al crear o editar una página nos aparecerá una barra de botones de edición.
 ![Barra de botones de edición](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/barra_botones_wiki.png)
 
 Hay que aclarar que el editor del wiki no es del tipo [WYSIWYG](http://es.wikipedia.org/wiki/WYSIWYG). Por tanto, no veremos inmediatamente los cambios de formato que producen los botones, sino que al pulsarlos se introducirán unas marcas en el texto. Para ver cómo quedará finalmente la página debemos guardarla o pulsar el botón _Preview_ que podemos encontrar al final de ésta.
@@ -54,7 +54,3 @@ Podemos hacerlo cuando pulsamos el botón _Edit Page_. Iremos al final de la pá
 1. Haz _commit_ y _push_.
 
 Si tienes problemas para hacer esto coméntalo en el [foro](https://groups.google.com/forum/#!forum/eneboo), te echaremos una mano.
-### 1. Prueba1
-### 2. Prueba3
-### 3. Prueba4
-### 4. Prueba5

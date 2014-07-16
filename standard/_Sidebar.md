@@ -5,4 +5,4 @@
 * [Área financiera]([Eneboo Standard] Área financiera)
 * [Área de sistema]([Eneboo Standard] Área de sistema)
 * [Cómo colaborar]([Eneboo Standard] Cómo colaborar)
-* [Prueba2]([Cómo colaborar] Prueba 2)
+* [Prueba2]([Cómo colaborar] Pruebass 2)

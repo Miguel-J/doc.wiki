@@ -27,6 +27,8 @@ web de github, es posible descargar el código en formato ZIP o Tar.gz.
 Tenga en cuenta que la detección de la versión actualmente se realiza usando 
 comandos de GIT, por lo que si no está usando GIT, el ejecutable no llevará 
 incrustada una versión correcta.
+
+`git clone https://github.com/gestiweb/eneboo/tree/2.4.5-dev`
  
 
 
@@ -40,6 +42,8 @@ En los fuentes hemos agregado un fichero llamado "compile-dependencies".  Este
 fichero contiene todos los paquetes necesarios para compilar AbanQ, un nombre 
 de paquete por lí­nea. Los nombres de paquete corresponden a Debian Wheezy, 
 por lo que en su distribución de linux puede que tengan otro nombre. 
+
+`apt-get install libc6-dev uuid-dev libice-dev libsm-dev libstdc++6-4.6-dev libx11-dev libxau-dev libxcb1-dev libxcursor-dev libxdmcp-dev libxext-dev libxfixes-dev libxinerama-dev libxrender-dev zlib1g-dev libmysqlclient-dev unixodbc-dev libpq-dev libxrandr-dev libxft-dev libqwt-dev libfcgi-dev`
 
 Si va a compilar para Windows desde Linux, debe además instalar los paquetes 
 que aparecen en "win32-compile-dependencies".

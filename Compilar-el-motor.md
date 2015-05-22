@@ -52,6 +52,7 @@ libxrandr-dev unixodbc-dev uuid-dev`
 
 Si va a compilar para Windows desde Linux, debe además instalar los paquetes 
 que aparecen en "win32-compile-dependencies".
+
 `apt-get install g++-mingw-w64-x86-64`
 
 Para MacOSX es posible que se requieran otros paquetes adicionales. Actualmente 

@@ -43,7 +43,7 @@ Ubuntu, están todas bajo el paquete "build-essential".
 En los fuentes hemos agregado un fichero llamado "compile-dependencies".  Este 
 fichero contiene todos los paquetes necesarios para compilar Eneboo, un nombre 
 de paquete por lí­nea. Los nombres de paquete corresponden a Debian Wheezy, 
-por lo que en su distribución de linux puede que tengan otro nombre. 
+por lo que en su distribución de Linux puede que tengan otro nombre. 
 
 `apt-get install libmysqlclient-dev libpq-dev libqwt-dev libsm-dev libxcursor-dev libxft-dev libxinerama-dev 
 libxrandr-dev unixodbc-dev uuid-dev`
@@ -54,6 +54,10 @@ Si va a compilar para Windows desde Linux, debe además instalar los paquetes
 que aparecen en "win32-compile-dependencies".
 
 `apt-get install g++-mingw-w64-x86-64`
+
+LIBQT3 obsoleta
+En las nuevas versiones del sistema Debian, las librerías QT3 han sido suprimidas. Para solucionarlo, o bien eliges una 
+`aptitude install  libqt3-mt-dev`
 
 Para MacOSX es posible que se requieran otros paquetes adicionales. Actualmente 
 no tenemos descrito aún el proceso de compilación cruzada para MacOSX.
@@ -77,7 +81,7 @@ estimado para 4 cores + Hyperthreading es de 10 minutos para la versión de
 Linux y 40 para la de Windows.
 
 Si compila para Linux en una distribución reciente, es posible que el 
-ejecutable no funcione en distribuciones antiguas (de hace 5 aí±os) por una 
+ejecutable no funcione en distribuciones antiguas (de hace 5 años) por una 
 incompatibilidad en la ABI. Sin embargo los ejecutables creados en SO antiguos 
 sí­ funcionan en los nuevos. En nuestro caso compilamos desde Debian Lenny 
 para Linux. (Es posible que el motivo sea un paquete libstdc++-xxx-dev 

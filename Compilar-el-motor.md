@@ -28,7 +28,7 @@ Tenga en cuenta que la detección de la versión actualmente se realiza usando
 comandos de GIT, por lo que si no está usando GIT, el ejecutable no llevará 
 incrustada una versión correcta.
 
-`git clone https://github.com/gestiweb/eneboo/tree/2.4.5-dev`
+`git clone https://github.com/eneboo/eneboo-core/`
  
 
 

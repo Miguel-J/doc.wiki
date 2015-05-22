@@ -17,7 +17,7 @@ Paso 1 - Obteniendo el código fuente
 
 Recomendamos el uso de GIT para descargar los fuentes. En la mayorí­a de 
 distribuciones GIT viene como paquete y se puede instalar sin problemas. En 
-Debian y Ubuntu basta con teclear "sudo apt-get install git-core" desde la 
+Debian y Ubuntu `sudo apt-get install git-core` desde la 
 consola.
 
 Si no desea usar GIT, desde la zona de descargas se suelen proveer paquetes de 

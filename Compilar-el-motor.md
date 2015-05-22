@@ -38,6 +38,8 @@ Paso 2 - Requisitos de compilación
 Vamos a necesitar las utilidades make, gcc, g++ y otras básicas. En Debian y 
 Ubuntu, están todas bajo el paquete "build-essential".
 
+`apt-get install build-essential`
+
 En los fuentes hemos agregado un fichero llamado "compile-dependencies".  Este 
 fichero contiene todos los paquetes necesarios para compilar AbanQ, un nombre 
 de paquete por lí­nea. Los nombres de paquete corresponden a Debian Wheezy, 

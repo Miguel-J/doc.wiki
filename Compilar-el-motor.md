@@ -45,7 +45,10 @@ fichero contiene todos los paquetes necesarios para compilar Eneboo, un nombre
 de paquete por lí­nea. Los nombres de paquete corresponden a Debian Wheezy, 
 por lo que en su distribución de linux puede que tengan otro nombre. 
 
-`apt-get install libc6-dev uuid-dev libice-dev libsm-dev libstdc++6-4.6-dev libx11-dev libxau-dev libxcb1-dev libxcursor-dev libxdmcp-dev libxext-dev libxfixes-dev libxinerama-dev libxrender-dev zlib1g-dev libmysqlclient-dev unixodbc-dev libpq-dev libxrandr-dev libxft-dev libqwt-dev libfcgi-dev`
+`apt-get install libmysqlclient-dev libpq-dev libqwt-dev libsm-dev libxcursor-dev libxft-dev libxinerama-dev 
+libxrandr-dev unixodbc-dev uuid-dev`
+
+### Compilaciones cruzadas
 
 Si va a compilar para Windows desde Linux, debe además instalar los paquetes 
 que aparecen en "win32-compile-dependencies".

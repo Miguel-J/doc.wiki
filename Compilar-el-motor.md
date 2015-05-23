@@ -1,42 +1,10 @@
-Compilar el motor
-=================================================
+# Compilar el motor
+Para compilar es necesario hacerlo desde Linux, incluso para producir ejecutables para otras plataformas (Windows, MacOS). Teóricamente es posible compilar Eneboo desde Windows o desde MacOS, pero no se ha intentado aún, por lo que es muy probable que falle la compilación nativa en estos sistemas.
 
-Para compilar es necesario hacerlo desde Linux, incluso para producir 
-ejecutables para otras plataformas (Windows, MacOS). Teóricamente es posible 
-compilar Eneboo desde Windows o desde MacOS, pero no se ha intentado aún, por 
-lo que es muy probable que falle la compilación nativa en estos sistemas.
-
-Si no tiene Linux, siempre puede instalar una máquina virtual con VirtualBox 
-y instalar dentro una imagen. 
-
-A continuación describimos el proceso: 
+Si no tiene Linux, siempre puede instalar una máquina virtual con VirtualBox y instalar dentro una imagen. Se aconseja la instalación de [Debian 6](http://cdimage.debian.org/cdimage/archive/)
  
-
-Paso 1 - Obteniendo el código fuente
---------------------------------------------------------------------
-
-Recomendamos el uso de GIT para descargar los fuentes. En la mayorí­a de 
-distribuciones GIT viene como paquete y se puede instalar sin problemas. En 
-Debian y Ubuntu `sudo apt-get install git-core` desde la 
-consola.
-
-Si no desea usar GIT, desde la zona de descargas se suelen proveer paquetes de 
-código fuente en tar.bz2, se pueden descargar igualmente. También, desde la 
-web de github, es posible descargar el código en formato ZIP o Tar.gz.
-
-Tenga en cuenta que la detección de la versión actualmente se realiza usando 
-comandos de GIT, por lo que si no está usando GIT, el ejecutable no llevará 
-incrustada una versión correcta.
-
-`git clone https://github.com/eneboo/eneboo-core/`
- 
-
-
-Paso 2 - Requisitos de compilación
---------------------------------------------------------------------
-
-Vamos a necesitar las utilidades make, gcc, g++ y otras básicas. En Debian y 
-Ubuntu, están todas bajo el paquete "build-essential".
+# Requisitos de compilación
+Vamos a necesitar las utilidades make, gcc, g++ y otras básicas. En Debian y Ubuntu, están todas bajo el paquete "build-essential".
 
 `apt-get install build-essential`
 
@@ -49,23 +17,28 @@ por lo que en su distribución de Linux puede que tengan otro nombre.
 libxrandr-dev unixodbc-dev uuid-dev`
 
 ### Compilaciones cruzadas
-
 Si va a compilar para Windows desde Linux, debe además instalar los paquetes 
 que aparecen en "win32-compile-dependencies".
 
 `apt-get install g++-mingw-w64-x86-64`
 
-LIBQT3 obsoleta
-En las nuevas versiones del sistema Debian, las librerías QT3 han sido suprimidas. Para solucionarlo, o bien eliges una 
-`aptitude install  libqt3-mt-dev`
+###LIBQT3 obsoleta
+En las nuevas versiones del sistema Debian, las librerías QT3 han sido suprimidas. para solucionarlo añade puedes usar las compilaciones del  [Projecto Tryphon](http://projects.tryphon.eu/blog/2012/10/12/qt3-backport-for-debian-wheezy-and-sid/)
+
+`echo "deb http://debian.tryphon.eu wheezy main" >> /etc/apt/sources; apt-get update; apt-get install  libqt3-mt-dev`
 
 Para MacOSX es posible que se requieran otros paquetes adicionales. Actualmente 
 no tenemos descrito aún el proceso de compilación cruzada para MacOSX.
 
- 
-Paso 3 - Compilar
---------------------------------------------------------------------
+## Obteniendo el código fuente
+Recomendamos el uso de GIT para descargar los fuentes. En la mayorí­a de distribuciones GIT viene como paquete y se puede instalar sin problemas. En Debian y Ubuntu desde la consola:
+`apt-get install git-core` 
 
+Si no desea usar GIT, desde la zona de descargas se suelen proveer paquetes de código fuente en tar.bz2, se pueden descargar igualmente. También, desde la web de github, es posible descargar el código en formato ZIP o Tar.gz. Tenga en cuenta que la detección de la versión actualmente se realiza usando comandos de GIT, por lo que si no está usando GIT, el ejecutable no llevará incrustada una versión correcta.
+
+`git clone https://github.com/eneboo/eneboo-core/`
+ 
+## Compilar
 El código fuente viene con un script llamado "build.sh", que acepta una serie 
 de opciones (no documentadas aún, se puede ver en el código fuente). Para 
 compilar para cada sistema, hemos creado unos scripts que pasan las opciones 
@@ -99,44 +72,20 @@ La compilación, una vez terminada, debe crear una carpeta llamada
 Eneboo perfectamente funcional. Al copiar esta carpeta a otro equipo, deberí­a 
 funcionar sin problemas.
 
-
-A.1 - Notas de compilación
---------------------------------------------------------------------
-
-A partir de la versión alpha4 (pendiente aún de release), la compilación para 
-Windows también funciona en Debian Lenny. 
-
+### Notas de compilación
 Para compilar de 64bits a 32bits, a veces hay que enlazar libXft.so en 
-algunos sistemas::
+algunos sistemas:
 
-    ln -s /usr/lib32/libXft.so.2 /usr/lib32/libXft.so
+`ln -s /usr/lib32/libXft.so.2 /usr/lib32/libXft.so`
+
+### Actualizar el código y limpiar el directorio de trabajo
+Para actualizar el código fuente, basta con hacer "git pull" y volver a compilar de nuevo. Pero a menudo, con cambios en el sistema de compilación, o en ficheros que no tienen las dependencias bien controladas, es posible que el resultado de la compilación falle. En estos casos es necesario limpiar el contenido de la compilación anterior.
+
+### Empaquetar en tar.bz2
+Aunque no es obligatorio, sí­ es más fácil llevarse las compilaciones a otro equipo usando un fichero comprimido en lugar de una carpeta. Es bastante sencillo de realizar, pero de todos modos, hemos provisto de unos scripts llamados export_linux32.sh, export_windows.sh, ... que automatizan la tarea y dejan el comprimido dentro de la carpeta export/.
  
 
-
-A.2 - Actualizar el código y limpiar el directorio de trabajo
---------------------------------------------------------------------
-
-Para actualizar el código fuente, basta con hacer "git pull" y volver a 
-compilar de nuevo. Pero a menudo, con cambios en el sistema de compilación, 
-o en ficheros que no tienen las dependencias bien controladas, es posible que 
-el resultado de la compilación falle. En estos casos es necesario limpiar el 
-contenido de la compilación anterior.
-
-
-
-B.1 - Empaquetar en tar.bz2
---------------------------------------------------------------------
-
-Aunque no es obligatorio, sí­ es más fácil llevarse las compilaciones a otro 
-equipo usando un fichero comprimido en lugar de una carpeta. Es bastante 
-sencillo de realizar, pero de todos modos, hemos provisto de unos scripts 
-llamados export_linux32.sh, export_windows.sh, ... que automatizan la tarea 
-y dejan el comprimido dentro de la carpeta export/.
- 
-
-B.2 - Empaquetar para Windows en formato Instalador EXE
---------------------------------------------------------------------
-
+### Empaquetar para Windows en formato Instalador EXE
 Estamos usando los instaladores de NSIS para crear estos ejecutables. Es un 
 instalador muy sencillo, que copia los ficheros en la carpeta adecuada y deja 
 unos accesos directos. Dentro del código fuente está el fichero "eneboo.nsi", 
@@ -148,14 +97,9 @@ introducir la versión a mano.
 El instalador se crea desde Windows, a partir del tar.bz2 empaquetado. El 
 proceso a grosso modo es el que sigue:
 
-1. Descomprimimos el tar.bz2 en windows y renombramos la carpeta a "eneboo"
+* Descomprimimos el tar.bz2 en windows y renombramos la carpeta a "eneboo"
+* Localizamos en el código fuente original el fichero de licencia COPYING.txt y lo copiamos dentro de la carpeta "eneboo"
+* Emplazamos el script eneboo.nsi en la carpeta padre de "eneboo".
+* Compilamos el script con el NSIS
 
-2. Localizamos en el código fuente original el fichero de licencia COPYING.txt 
-y lo copiamos dentro de la carpeta "eneboo"
-
-3. Emplazamos el script eneboo.nsi en la carpeta padre de "eneboo".
-
-4. Compilamos el script con el NSIS
-
-Con esto, deberí­a crearnos el ejecutable con el nombre que se le haya 
-especificado en el script.
+Con esto, deberí­a crearnos el ejecutable con el nombre que se le haya especificado en el script.

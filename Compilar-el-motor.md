@@ -1,7 +1,7 @@
 # Compilar el motor
 Para compilar es necesario hacerlo desde Linux, incluso para producir ejecutables para otras plataformas (Windows, MacOS). Teóricamente es posible compilar Eneboo desde Windows o desde MacOS, pero no se ha intentado aún, por lo que es muy probable que falle la compilación nativa en estos sistemas.
 
-Si no tiene Linux, siempre puede instalar una máquina virtual con VirtualBox y instalar dentro una imagen. Se aconseja la instalación de [Debian 6](http://cdimage.debian.org/cdimage/archive/)
+Si no tiene Linux, siempre puede instalar una máquina virtual con VirtualBox y instalar dentro una imagen. Se aconseja la instalación de [Debian 7 Wheezy](http://cdimage.debian.org/cdimage/archive/)
  
 # Requisitos de compilación
 Vamos a necesitar las utilidades make, gcc, g++ y otras básicas. En Debian y Ubuntu, están todas bajo el paquete "build-essential".

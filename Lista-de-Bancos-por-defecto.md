@@ -1,0 +1,16 @@
+No se muy bien donde colocar esto. 
+Este es un listado de los bancos Españoles con su código de entidad y su código BIC 
+
+"0049", "BANCO SANTANDER", "BSCH"
+"0075", "BANCO POPULAR", "POPUESMM"
+"0081", "BANCO DE SABADELL", "BSABESBB"
+"0128", "BANKINTER", "BKBKESMM"
+"0182","BBVA", "BBVAESMM"
+"0487","BANCO MARE NOSTRUM", "GNMNESMM"
+"2038", "BANKIA", "CAHMESMM"
+"2048", "LIBERBANK", "CECAESMM"
+"2080", "ABANCA", "CAGLESMM"
+"2085", "IBERCAJA", "CAZRES2Z"
+"2095","KUTXABANK", "BASKES2B"
+"2100", "CAIXABANK", "CAIXESBB"
+"2103", "UNICAJA", "UCJAES2M"

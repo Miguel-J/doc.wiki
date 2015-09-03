@@ -1,8 +1,9 @@
 Para trabajar con Eneboo necesitamos lo siguiente:
 
-* Instalar el motor Eneboo.
-* Instalar un gestor de bases de datos (recomendado PostgreSQL).
-* Cargar los módulos y extensiones deseadas.
+* [Instalar el motor Eneboo.](#instalar-el-motor-eneboo)
+* [Instalar un gestor de bases de datos (recomendado PostgreSQL).](#instalar-un-gestor-de-bases-de-datos-PostgreSQL)
+* [Acceder a la aplicación.](#acceder-a-la-aplicación)
+* [Cargar los módulos y extensiones deseadas.](#cargar-los-módulos-y-extensiones-deseadas)
 
 
 # 1. Instalar el motor Eneboo:
@@ -93,8 +94,37 @@ Cuando tengamos instalados el motor Eneboo y el gestor de bases de datos, ya pod
 1. Se iniciará el programa y se mostrará el entorno Eneboo.
 
 
+## Añadir usuarios para acceder a eneboo (usando PostgreSQL):
+
+- Durante la instalación/configuración de postgresql te habrá pedido contraseña para el usuario "postgres". Si no fue asi, su contraseña estará vacía
+
+- Abre el pgAdminIII y haz doble clic sobre tu servidor postgreSQL
+
+- Te pedirá la contraseña del usuario postgres... le das la que configuraste o la dejas vacía si no lo hiciste
+
+- Se desplegará una lista de opciones para tu servidor... haz clic derecho sobre "Roles de login" y pincha en "Nuevo rol de login"
+
+- Se abrirá una ventana para que configures el nuevo usuario... le das nombre y contraseña, en la pestaña "privilegios de rol" marcas todas las casillas y aceptas
+
+- A partir de este momento, estos son tu usuario y contraseña para acceder a eneboo (puedes crear tantos usuarios como quieras)
+
+
+
 
 # 4. Cargar los módulos y extensiones deseadas
+
+Eneboo es una aplicación modular. Esto significa que podemos ampliarlo añadiendo funcionalidades sobre la aplicación base.
+
+Actualmente ya existen módulos para:
+
+- Facturación (compras, ventas, almacen, tesorería, etc.)
+- Contabilidad (contabilidad integrada, modelos fiscales, etc.)
+- CRM (gestión de la relación con los clientes)
+- Colaboracion (proyectos, procesos, gestión documental, etc.)
+- Dirección (analisis de datos)
+- Formacion, Recursos Humanos, Sistema, etc.
+
+Además de los _módulos_, existen las _extensiones_ que permiten modificar el comportamiento estandar de los módulos o añadir nuevas funciones.
 
 ## Cargar el paquete de Eneboo Standard
 
@@ -124,7 +154,7 @@ Para empezar a trabajar podemos instalar este paquete de la siguiente forma:
     * Localizar el archivo standard.eneboopkg y pulsar _Abrir_. Cuando finalice la carga, Eneboo Standard estará listo para empezar a trabajar.
 
 
-## Cargar otros módulos:
+## Cargar módulos en Eneboo:
 
 Todos los módulos de eneboo se pueden descargar del GIT oficial: https://github.com/eneboo/eneboo-modules
 
@@ -140,22 +170,6 @@ Todos los módulos de eneboo se pueden descargar del GIT oficial: https://github
 
 ## Aplicar extensiones para modificar los módulos de eneboo:
 
-Esto ya es un tema algo más complicado, pero por si te interesa buscar información, solo decir que las extensiones se aplican con las eneboo-tools
+Todos las extensiones de eneboo publicadas se pueden descargar del GIT oficial: https://github.com/eneboo/eneboo-features
 
-
-
-
-
-# Añadir usuarios para acceder a eneboo (usando PostgreSQL):
-
-- Durante la instalación/configuración de postgresql te habrá pedido contraseña para el usuario "postgres". Si no fue asi, su contraseña estará vacía
-
-- Abre el pgAdminIII y haz doble clic sobre tu servidor postgreSQL (a la izquierda, es la linea marcada en azul en tu ultimo pantallazo)
-
-- Te pedirá la contraseña del usuario postgres... le das la que configuraste o la dejas vacía si no lo hiciste
-
-- Se desplegará una lista de opciones para tu servidor... haz clic derecho sobre "Roles de login" y pincha en "Nuevo rol de login"
-
-- Se abrirá una ventana para que configures el nuevo usuario... le das nombre y contraseña, en la pestaña "privilegios de rol" marcas todas las casillas y aceptas
-
-- A partir de este momento, estos son tu usuario y contraseña para acceder a eneboo (puedes crear tantos como quieras, claro ;)
+Las extensiones se pueden aplicar con las _eneboo-tools_.

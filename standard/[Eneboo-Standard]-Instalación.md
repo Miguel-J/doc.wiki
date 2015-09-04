@@ -1,9 +1,9 @@
 Para trabajar con Eneboo necesitamos lo siguiente:
 
-* [Instalar el motor Eneboo.](#instalar-el-motor-eneboo)
-* [Instalar un gestor de bases de datos (recomendado PostgreSQL).](#instalar-un-gestor-de-bases-de-datos-PostgreSQL)
-* [Acceder a la aplicación.](#acceder-a-la-aplicación)
-* [Cargar los módulos y extensiones deseadas.](#cargar-los-módulos-y-extensiones-deseadas)
+1. [Instalar el motor Eneboo.](#instalar-el-motor-eneboo)
+2. [Instalar un gestor de bases de datos (recomendado PostgreSQL).](#instalar-un-gestor-de-bases-de-datos-PostgreSQL)
+3. [Acceder a la aplicación.](#acceder-a-la-aplicación)
+4. [Cargar los módulos y extensiones deseadas.](#cargar-los-módulos-y-extensiones-deseadas)
 
 
 # 1. Instalar el motor Eneboo:
@@ -57,7 +57,12 @@ El motor Eneboo nos permite acceder, desde cualquier equipo, a los datos de la a
 
 # 2. Instalar un gestor de bases de datos PostgreSQL:
 
-Descargar e instalar el gestor de bases de datos PostgreSQL del [área de descarga de PostgreSQL](http://www.enterprisedb.com/products-services-training/pgdownload), eligiendo el instalador adecuado para el sistema operativo en el que queremos instalarlo.
+El instalador oficial PostgreSQL incluye:
+
+- El gestor de bases de datos **PostgreSQL**
+- Herramienta de administración gráfica **pgAdminIII**
+
+Podemos descargar el instalador del [área de descarga de PostgreSQL](http://www.enterprisedb.com/products-services-training/pgdownload), eligiendo el adecuado para el sistema operativo en el que queremos instalarlo.
 
 * Recomendamos la última versión estable (actualmente la 9.1)
 
@@ -89,24 +94,30 @@ Cuando tengamos instalados el motor Eneboo y el gestor de bases de datos, ya pod
 
 1. Pulsar el botón _Conectar_.
 
-    * La primera vez que accedamos, cuando aun no existe la base de datos, se mostrará un mensaje con el texto _La base de datos XXXXXX no existe ¿Quiere crearla?_. Pulsar _Sí_.
+    * La primera vez que conectemos, cuando aun no existe la base de datos, se mostrará un mensaje con el texto _"La base de datos no existe ¿Quiere crearla?"_. Pulsar _Sí_.
 
 1. Se iniciará el programa y se mostrará el entorno Eneboo.
+
+    * Podemos crear tantas bases de datos como queramos, una para cada empresa que queramos gestionar con Eneboo. Siempre se usarán los mismos usuarios con sus contraseñas.
 
 
 ## Añadir usuarios para acceder a eneboo (usando PostgreSQL):
 
-- Durante la instalación/configuración de postgresql te habrá pedido contraseña para el usuario "postgres". Si no fue asi, su contraseña estará vacía
+En el paso anterior nos conectamos con el usuario administrador (postgres), pero cada usuario que trabaja con Eneboo puede tener su propio usuario y contraseña. Para esto podemos crear nuevos usuarios:
 
-- Abre el pgAdminIII y haz doble clic sobre tu servidor postgreSQL
+1. Iniciamos la aplicación pgAdminIII (instalada junto al gestor PostgreSQL en el punto 2)
 
-- Te pedirá la contraseña del usuario postgres... le das la que configuraste o la dejas vacía si no lo hiciste
+2. Hacemos doble clic en la linea de nuestro servidor postgreSQL
 
-- Se desplegará una lista de opciones para tu servidor... haz clic derecho sobre "Roles de login" y pincha en "Nuevo rol de login"
+3. Nos pedirá la contraseña del usuario postgres (la del administrador, configurada en el punto 2)
 
-- Se abrirá una ventana para que configures el nuevo usuario... le das nombre y contraseña, en la pestaña "privilegios de rol" marcas todas las casillas y aceptas
+    * Durante la instalación/configuración nos habrá pedido contraseña para el usuario "postgres". Si no fue asi, su contraseña estará vacía.
 
-- A partir de este momento, estos son tu usuario y contraseña para acceder a eneboo (puedes crear tantos usuarios como quieras)
+4. Se desplegará una lista de opciones. Hacemos clic derecho sobre la linea "Roles de login" y pinchamos en "Nuevo rol de login"
+
+5. Se abrirá una ventana para configurar el nuevo usuario. Le damos nombre y contraseña y, en la pestaña "privilegios de rol", marcamos todas las casillas y aceptamos.
+
+A partir de este momento, podemos acceder a Eneboo con este nuevo usuario y su contraseña (podemos crear tantos usuarios como necesitemos)
 
 
 
@@ -158,13 +169,17 @@ Para empezar a trabajar podemos instalar este paquete de la siguiente forma:
 
 Todos los módulos de eneboo se pueden descargar del GIT oficial: https://github.com/eneboo/eneboo-modules
 
-- Verás que en esa página del GIT tienes a la derecha un botón para "Descargar ZIP"... descárgalo y descomprime
+1. En esta página del GIT veremos a la derecha un botón para "Descargar ZIP". Lo descargamos y descomprimimos.
 
-- En el menú Sistema > Administración pincha ahora en "Cargar directorio de módulos"
+2. Accedemos a Eneboo. En el menú Sistema > Administración pinchamos en "Cargar directorio de módulos"
 
-- Busca el ZIP que descomprimiste y selecciona la carpeta del módulo que quires probar (o, si quieres hacer pruebas de todos, selecciona toda la carpeta)
+3. Se abre una ventana para que seleccionemos el directorio de módulos que queremos cargar. Buscamos la carpeta que descomprimimos en el primer paso y seleccionamos la carpeta que contenga el módulo o módulos que queremos probar.
 
-- Empezará un proceso automático que significa que los nuevos módulos se están cargando en la base de datos
+    * P.ej. para cargar sólo el módulo de TPV seleccionamos la carpeta /ruta-carpeta-descomprimida/facturación/tpv
+    * P. ej. para cargar todos los módulos de contabilidad, seleccionamos la carpeta /ruta-carpeta-descomprimida/contabilidad
+    * P.ej. si queremos probar todos los módulos disponibles, seleccionamos la carpeta descomprimida
+
+4. Empezará un proceso automático que cargará los nuevos módulos (al terminar el proceso se cerrará el menú y ya podemos empezar a trabajar)
 
 
 

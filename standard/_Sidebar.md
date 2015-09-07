@@ -1,5 +1,6 @@
 * [Introducción]([Eneboo Standard] Introducción)
 * [Instalación]([Eneboo Standard] Instalación)
+* [Cargar módulos y aplicar extensiones]([Eneboo Standard] Cargar módulos y aplicar extensiones)
 * [Primeros pasos]([Eneboo Standard] Primeros pasos)
 * [Área de facturación]([Eneboo Standard] Área de facturación)
 * [Área financiera]([Eneboo Standard] Área financiera)

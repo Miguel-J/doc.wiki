@@ -20,6 +20,16 @@ Para usar Eneboo-Reports necesitamos lo siguiente:
 `# eneboo-mergetool folder-patch ext1058-jplugin_plus parcheado9002 final`
 3. En eneboo, cargamos los módulos de la carpeta "final" que acabamos de generar
 
+# Paquete de módulos de Eneboo Standar
+
+Hay disponible un paquete standar que ya tiene incluidas las siguientes extensiones:
+
++ext9002-jasper_plugin
++ext1058-jplugin_plus
++ext9049-sepa_19b2b 
+
+www.eneboo.org/pub/contrib/2.4.5.1-rc7/prj0001-standard-2015_06_25.eneboopkg
+
 
 # Enlaces:
 

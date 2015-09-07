@@ -11,7 +11,7 @@ Bienvenido al wiki de documentación de la [Comunidad Eneboo](http://www.eneboo.
 * [Cómo colaborar]([Eneboo Standard] Cómo colaborar)
 
 # Área técnica
-* Modificación de informes (Jasper Reports)
+* [Eneboo-Reports](Eneboo-Reports) (Informes con Jasper Reports)
 * [Compilar el motor](Compilar el motor)
 * [EnebooTools](EnebooTools)
 * [Bancos](Lista de Bancos por defecto)

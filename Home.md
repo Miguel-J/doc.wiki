@@ -5,6 +5,7 @@ El proyecto Eneboo Standard incluye los módulos de Facturación y Contabilidad 
 
 * [Introducción]([Eneboo Standard] Introducción)
 * [Instalación]([Eneboo Standard] Instalación)
+* [El entorno de trabajo en Eneboo]([Eneboo Standard] Entorno de trabajo)
 * [Primeros pasos]([Eneboo Standard] Primeros pasos)
 * [Área de facturación]([Eneboo Standard] Área de facturación)
 * [Área financiera]([Eneboo Standard] Área financiera)

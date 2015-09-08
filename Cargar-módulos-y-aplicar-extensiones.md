@@ -11,34 +11,6 @@ Actualmente existen módulos para:
 
 Además de los _módulos_, existen _extensiones_ que permiten modificar el comportamiento estandar de los módulos o añadir nuevas funciones.
 
-## Cargar el paquete de Eneboo Standard
-
-El proyecto _Eneboo Standard_ añade los módulos oficiales de Facturación y Contabilidad (Financiera) y algunas de las extensiones que consideramos imprescindibles para cualquier empresa:
-
-    * ext0001-co_subarticulo - Subcuenta de venta asociada a los artículos
-    * ext0002-norma58 - Creación de un fichero de texto de una remesa de recibos según la norma 58
-    * ext0005-infovtos - Informe de vencimientos de recibos de clientes y proveedores
-    * ext0011-info_riesgocli - Informe de riesgo acumulado de clientes.
-    * ext0014-recibosprov - Informe de riesgo acumulado de clientes.
-    * ext0020-co_renumasiento - Renumeración automática de asientos
-    * ext0022-diaspagoprov - Establecimiento de determinados días del mes como días de pago para un proveedor
-    * ext0048-listadoscliprov - Listados de clientes y proveedores
-    * ext0125-cambio_empresa - Cambio de empresa sin salir de la aplicación
-    * ext0157-co_traspasoejer - Traspaso de movimientos contables entre dos subcuentas
-    * ext0224-pgc2008 - Adaptaciones al nuevo plan general contable 2008
-    * ext0308-multilinea - Descripción de texto largo multilínea en los artículos 
-    * ext0599-iva_periodos - Distintos % de iva para un determinado tipo de impuesto
-    * ext0450-envio_mail - Envío directo de emails
-
-Para empezar a trabajar podemos instalar este paquete de la siguiente forma:
-
-1. Descargar el [paquete de Eneboo Standard](http://www.eneboo.com/pub/contrib/standard-modules/standard.eneboopkg).
-
-2. Cargar el paquete de Eneboo Standard (solo disponible con el motor versión dbAdmin):
-    * En el área de _Módulos_ de la parte izquierda, abrir la opción _Sistema -> Administración -> Cargar Paquete de módulos_.
-    * Localizar el archivo standard.eneboopkg y pulsar _Abrir_. Cuando finalice la carga, Eneboo Standard estará listo para empezar a trabajar.
-
-
 ## Cargar módulos en Eneboo:
 
 Todos los módulos de eneboo se pueden descargar del GIT oficial: https://github.com/eneboo/eneboo-modules

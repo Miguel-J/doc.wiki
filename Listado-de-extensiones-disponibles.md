@@ -1,0 +1,109 @@
+- 0001 – cosubarticulo	Subcuenta de venta asociada a los artículos
+- 0002 – norma58		Creación de un fichero de texto de una remesa de recibos según la norma 58
+- 0003 – pesosmedidas	Pesos y medidas en los artículos y la facturación
+- 0004 – portes		Valor de portes por cada cliente, a aplicar en la facturación
+- 0005 – infovtos		Informe de vencimientos de recibos de clientes y proveedores
+- 0006 – rappel		Rappel - Descuentos automáticos por cantidad en clientes y proveedores
+- 0007 – diaspago		Establecimiento de determinados días del mes como días de pago para un cliente
+- 0008 – envases		Agrupación de un determinado número de unidades de un artículo en grupos o envases
+- 0009			Creación masiva de albaranes a partir de pedidos, facturas a partir de albaranes, etc
+- 0010 – dtoesp		Descuento especial para clientes y proveedores, aplicado en facturación (e independiente del dto. de lineas)
+- 0011 – info_riesgocli	Informe de riesgo acumulado de clientes.
+- 0012 – list_prec_tarif	Listado de precios de los artículos asociados a cada tarifa
+- 0013 – ivaincluido	Artículos con PVP establecido con o sin IVA
+- 0014 – recibosprov	Recibos de proveedores
+- 0015 – subfamilia	Subfamilias: agrupación de familias en conjuntos
+- 0016 – servicios_cli	Control de prestación de servicios a clientes -reparaciones, asistencia técnica, etc.-
+- 0017			Tallas y colores en almacén y facturación
+- 0018 – numserie		Control de números de serie en los artículos
+- 0019			Control de calidad del servicio prestado por proveedores
+- 0020 – renumasiento	Renumeración automática de asientos
+- 0021 – modimpresion	Selección de plantillas de impresión mediante ficheros .kut
+- 0022 – diaspagoprov	Establecimiento de determinados días del mes como días de pago para un proveedor 
+- 0023			Asociación (agrupación) de varios presupuestos en un pedido
+- 0025 – comprecibos	Compensación de recibos
+- 0029 – pagosmulti	Gestión de ingresos que abonan más de un recibo de cliente
+- 0030 – pedprovcli	Generación de pedidos a proveedor a partir de pedidos de cliente
+- 0031 – articulos_comp	Artículos compuestos: kits de productos
+- 0032 – liqagentes	Liquidaciones a agentes comerciales
+- 0033 – anticipos	Pagos anticipados o adelantos desde un pedido de cliente
+- 0034 – iva_barcode	Adaptación de TPV para tallas y colores e IVA incluido
+- 0039 – info_ventasmes	Informe de unidades vendidas por mes
+- 0043 – act_precios	Actualización de precios de artículos a partir de un fichero de texto
+- 0045 – traza_info	Informe de seguimiento de productos: ventas, compras, cambios de stocks
+- 0046			Clientes potenciales a los que puede hacerse presupuesto y convertir en clientes reales
+- 0048 – listadoscliprov	Listados de clientes y proveedores
+- 0051 – tpv_iva_incl	Adaptación del  TPV para artículos con IVA incluido
+- 0052			Envases para el módulo de TPV
+- 0053 – barcode		Gestión de tallas y colores por combinaciones talla-color (barcodes)
+- 0054 – pagosmultiprov	Gestión de pagos que abonan más de un recibo de proveedor
+- 0055 – flux_ecommerce	Tienda virtual eStoreQ
+- 0058			Adaptación de TPV para números de serie
+- 0068 – info_ventascli	Informe de clientes con datos de ventas por cliente
+- 0075 – info_ventasmcli	Informe de ventas mensuales por clientes
+- 0086 – co_punteo	Punteo de partidas en contabilidad
+- 0100 – jasper		Informes con JasperReports
+- 0101 – visor_externo	Visualizar informes con un visor externo
+- 0102 – jasper_plus	Informes con JasperReports compatibles con ext0450-envio_mail. No necesita la ext0100-jasper
+- 0108 – pagaresprov	Pagarés de proveedor (con cálculo de códigos)
+- 0125 – cambio_empresa	Cambio de empresa sin salir de la aplicación
+- 0127			Adaptación de TPV para números de serie con artículos compuestos
+- 0131 – factperiodica	Facturación periódica a clientes: contratos de mantenimiento, suscripciones, etc
+- 0135 – trazabilidad	Trazabilidad (seguimiento de entradas y salidas) de artículos
+- 0157 – traspasosubcta	Traspaso de movimientos contables entre dos subcuentas
+- 0158			Presupuestos con formato documento de texto
+- 0196			Validación del CIF/NIF por países
+- 0200 – etiquetascli	Etiquetas de direcciones de clientes y proveedores
+- 0202			Bloqueo seguro de facturas de clientes
+- 0207			Creación de pedidos a proveedor a partir de las cantidades en stock
+- 0223 – centroscoste	Contabilidad y facturación por centros de coste
+- 0224 – pgc2008		Adaptaciones al nuevo plan general contable 2008
+- 0228 – efactura		Facturación electrónica
+- 0239			Visor rápido de precios de artículos
+- 0240			Informes de facturas de cliente/proveedor totalizados por día, mes y trimestre
+- 0272 – co_traspasoejer	Volcado de datos de contabilidad y facturación de uno a otro ejercicio
+- 0303 – servcli_ivainc	Iva Incluido en servicios de cliente
+- 0308 – multilinea	Modifica el campo descripción de los artículos para que sea multilínea
+- 0338 – artobsoleto	Artículos descatalogados u obsoletos
+- 0344 – proyectoscc	Funcionalidad de centros de coste integrada con proyectos
+- 0362 – remesasprov	Remesas de Proveedor y norma 34
+- 0366 – prev_pagos	Previsiones de pagos
+- 0369			Gestión de versiones de presupuestos de clientes
+- 0384 – num_lineas_cli	Numera y ordena las líneas de los documentos de facturación de cliente.
+- 0408 – eti_articulo	Etiquetas por artículo en artículos y albaranes de proveedor
+- 0417 – gastosdevolcli	Gastos por devolución de recibos de cliente
+- 0445 – norma43		Importación de movimiento bancarios ( AEB norma 43 ) y casación automática de los mismos
+- 0450 – envio_mail	Envío de correo-e usando cliente externo
+- 0495 – co_digitcontabl	Permite generar el informe de digitalización contable
+- 0514			Multiempresa (varias empresas en una misma base de datos)
+- 0532			Marcar documentos de facturación como impresos
+- 0573 – tpv_tactil	TPV adaptado para el funcionamiento en monitores táctiles
+- 0599 – iva_periodos	Distintos porcentajes de iva para un determinado tipo de impuesto. Por periodos de tiempo
+- 0602 – fras_import	Facturas de importación
+- 0648 – tpv_tactil_iva_incl	Tpv tactil + Iva incluido
+- 1050 – megar		Extensión de Megar Oil
+- 1052 – gestesoreria	Tesorería ampliada
+- 1053 – gtesoreria	Clase intermedia entre oficial y gestesoreria para tesorería ampliada
+- 1056 – usupedcli	Seguimiento de los usuarios que crean, empaquetan, albaranan y facturan uno o varios pedidos de cliente
+- 1057 – traducciones	Traducciones de campos
+- 1058 – jplugin_plus	jasper_plugin extendida para listar informes de un directorio al imprimir
+- 1059 – prnusuario	Asignar una impresora predeterminada para cada usuario en impresión de informes .kut
+- 1061 – scab		Extensión exlusivamente dependiente de oficial que actualiza stock al validar el formulario para evitar bloqueos. No puede estar detrás de otras clases, solo de oficial. No es compatible con articulos compuestos. No contempla TPV
+- 1065 – base_modelos	Extensión que hace de base para las extensiones de los modelos de Hacienda
+- 8000 – precioesp	Precio especial para clientes según articulos
+- 9002 – jasper_plugin	Implementación de Jasper Reports. Método librería abkjasper. Para el uso de informes Jasper mediante un plugin sencillo.
+- 9011 – produccion	Extensión para mezclar módulos de producción con el resto de módulos oficiales
+- 9012 – estoreboo	Todas las extensiones necesarias para estoreQ v3 (0055,ec_pro y 0015)
+- 9013 – jasper_plugin_tpv	Adaptación para el uso de Eneboo Reports con el módulo de tpv
+- 9014 – jasper_plugin_tpv_tactil	Adaptación para el uso de Eneboo Reports con el módulo de tpv y la extensión tactil
+- F014 – ordercols	Personalizar el orden de columnas de los master
+- F015 – reportUnico	Pasa los parametros necesarios para usar el report único
+- F022 – ampli-referencia	Ampliación a 50 caracteres las referencias de artículos
+- F023 – sat-ampli-referencia	Ampliación a 50 caracteres las referencias del módulo de SAT
+- F024 – tpv-ampli-referencia	Ampliación a 50 caracteres las referencias del módulo de TPV
+- G006 – modelosfiscales	Adaptaciones para modelos fiscales
+- G007 – fluxecpro	EstoreQ Pro + Traducciones
+- G008 – modelosfiscales2	Adaptación modelos fiscales 115, 180 y otros
+- G009 – sat_iva_incl	IVA incluido para extensión de servicios de asistencia técnica
+- G010 – numserie_iva_incl	Ajustes para numserie + ivaincuido
+- G011 – traducciones	Traducciones

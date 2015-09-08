@@ -1,9 +1,9 @@
 Para trabajar con Eneboo necesitamos lo siguiente:
 
-1. [Instalar el motor Eneboo.](#instalar-el-motor-eneboo)
-2. [Instalar un gestor de bases de datos (recomendado PostgreSQL).](#instalar-un-gestor-de-bases-de-datos-PostgreSQL)
-3. [Acceder a la aplicación.](#acceder-a-la-aplicación)
-4. [Cargar el paquete de Eneboo Standard.](# 4. Cargar el paquete de Eneboo Standard)
+1. [Instalar el motor Eneboo.](#1-instalar-el-motor-eneboo)
+2. [Instalar un gestor de bases de datos (recomendado PostgreSQL).](#2-instalar-un-gestor-de-bases-de-datos-PostgreSQL)
+3. [Acceder a la aplicación.](#3-acceder-a-la-aplicación)
+4. [Cargar el paquete de Eneboo Standard.](#4-cargar-el-paquete-de-Eneboo-Standard)
 
 
 # 1. Instalar el motor Eneboo:

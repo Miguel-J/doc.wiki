@@ -3,6 +3,7 @@ Para trabajar con Eneboo necesitamos lo siguiente:
 1. [Instalar el motor Eneboo.](#instalar-el-motor-eneboo)
 2. [Instalar un gestor de bases de datos (recomendado PostgreSQL).](#instalar-un-gestor-de-bases-de-datos-PostgreSQL)
 3. [Acceder a la aplicación.](#acceder-a-la-aplicación)
+4. [Cargar el paquete de Eneboo Standard.](#cargar-el-paquete-de-Eneboo-Standard)
 
 
 # 1. Instalar el motor Eneboo:
@@ -116,4 +117,44 @@ En el paso anterior nos conectamos con el usuario administrador (postgres), pero
 
 5. Se abrirá una ventana para configurar el nuevo usuario. Le damos nombre y contraseña y, en la pestaña "privilegios de rol", marcamos todas las casillas y aceptamos.
 
-A partir de este momento, podemos acceder a Eneboo con este nuevo usuario y su contraseña (podemos crear tantos usuarios como necesitemos)
+A partir de este momento, podemos acceder a Eneboo con este nuevo usuario y su contraseña. Ppodemos crear tantos usuarios como necesitemos.
+
+
+
+# 4. Cargar el paquete de Eneboo Standard
+
+El proyecto _Eneboo Standard_ es un paquete que añade de una sola vez los módulos oficiales de Facturación y Contabilidad (Financiera) y algunas de las extensiones que consideramos imprescindibles para cualquier empresa. Permite que en pocos minutos Eneboo esté listo para trabajar con las funcionalidades básicas.
+
+La primera versión del paquete Standard incluye las siguientes extensiones:
+
+    * ext0001-co_subarticulo - Subcuenta de venta asociada a los artículos
+    * ext0002-norma58 - Creación de un fichero de texto de una remesa de recibos según la norma 58
+    * ext0005-infovtos - Informe de vencimientos de recibos de clientes y proveedores
+    * ext0011-info_riesgocli - Informe de riesgo acumulado de clientes.
+    * ext0014-recibosprov - Informe de riesgo acumulado de clientes.
+    * ext0020-co_renumasiento - Renumeración automática de asientos
+    * ext0022-diaspagoprov - Establecimiento de determinados días del mes como días de pago para un proveedor
+    * ext0048-listadoscliprov - Listados de clientes y proveedores
+    * ext0125-cambio_empresa - Cambio de empresa sin salir de la aplicación
+    * ext0157-co_traspasoejer - Traspaso de movimientos contables entre dos subcuentas
+    * ext0224-pgc2008 - Adaptaciones al nuevo plan general contable 2008
+    * ext0308-multilinea - Descripción de texto largo multilínea en los artículos 
+    * ext0599-iva_periodos - Distintos % de iva para un determinado tipo de impuesto
+    * ext0450-envio_mail - Envío directo de emails
+
+La segunda versión del paquete añade, a las anteriores, las siguientes extensiones:
+
+    * ext9002-jasper_plugin - Implementación de Jasper Reports para el uso de informes Jasper
+    * ext1058-jplugin_plus - jasper_plugin extendida para listar informes de un directorio al imprimir
+    * ext9049-sepa_19b2b - Generación de ficheros formato SEPA19 para remesas
+
+
+Para empezar a trabajar podemos instalar este paquete de la siguiente forma:
+
+1. Descargar el [paquete de Eneboo Standard]
+    * Primera versión: http://www.eneboo.com/pub/contrib/standard-modules/standard.eneboopkg
+    * Segunda versión: http://www.eneboo.org/pub/contrib/2.4.5.1-rc7/prj0001-standard-2015_06_25.eneboopkg
+
+2. Cargar el paquete de Eneboo Standard (solo disponible con el motor versión dbAdmin):
+    * En el área de _Módulos_ de la parte izquierda, abrir la opción _Sistema -> Administración -> Cargar Paquete de módulos_.
+    * Localizar el archivo standard.eneboopkg y pulsar _Abrir_. Cuando finalice la carga, Eneboo Standard estará listo para empezar a trabajar.

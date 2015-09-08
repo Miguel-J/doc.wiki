@@ -5,17 +5,6 @@
 1. Abrimos la opción de menú _Área de Facturación > Principal > Empresa_.
 2. Sustituimos los datos que aparecen por los de nuestra empresa.
 
-# Entorno Eneboo
-
-El entorno de trabajo Eneboo consiste en un _menú de opciones_ situado a la izquierda y un _área de datos_ situado a la derecha.
-
-![Entorno Eneboo](https://raw.githubusercontent.com/eneboo/doc/master/images/standard/entorno.png)
-
-## El menú de opciones
-
-Aquí podemos encontrar todas las opciones y funciones de Eneboo. Para abrir cada una haremos doble clic con el botón izquierdo del ratón sobre ellas. La pantalla correspondiente a la opción seleccionada se abrirá en el área de datos.
-
-En la vista _Módulos_ podemos encontrar todas las opciones. La vista _Recientes_ se irá rellenando automáticamente con las últimas opciones usadas. En la vista _Marcadores_ podemos situar las opciones que usamos con más frecuencia. Para hacerlo, localizamos una opción en la vista _Módulos_, hacemos clic derecho y seleccionamos _Añadir a marcadores_.
 
 # Cómo crear una factura de venta
 

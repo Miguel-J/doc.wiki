@@ -1,9 +1,87 @@
 # Configuración inicial
 
-## Datos de la empresa
+Antes de iniciar el trabajo con Eneboo debemos configurar una serie de datos necesarios para su funcionamiento:
+
+- Almacenes
+- Formas de pago
+- Serie y ejercicio de facturación
+- Fichas de clientes y proveedores
+- Artículos
+- Datos de la empresa
+
+
+
+## Almacenes
+
+Los almacenes sirven para controlar el stock de los artículos. Es posible controlar el stock independiente en varias localizaciones. Las compras y las ventas afectan al stock de un almacén en concreto. En las fichas de artículos podemos consultar el stock actual en cada almacén.
+
+Podemos registrar todos los que necesitemos:
+
+1. Abrimos la opción de menú _Área de Facturación > Almacén > Almacenes_.
+2. Pulsamos el botón _Insertar Registro_.
+3. Indicamos al menos un nombre para el almacén. También podemos registrar datos de dirección y contacto de ese almacén.
+
+
+
+## Formas de pago
+
+Para generar documentos de compra o venta, necesitaremos indicar una forma de pago. Podemos registrar todas las que necesitemos:
+
+1. Abrimos la opción de menú _Área de Facturación > Principal > Formas de pago_.
+2. Indicamos un código y la descripción de la forma de pago.
+3. Insertamos cada plazo de la forma de pago, indicando para cada uno el número de días aplazados y el % del importe.
+
+
+
+## Serie y ejercicio de facturación
+
+Para generar documentos de compra o venta, necesitaremos indicar una serie y un ejercicio de facturación para el documento. Podemos registrar todos los que necesitemos:
+
+#### Series
+1. Abrimos la opción de menú _Área de Facturación > Principal > Series de facturación_.
+2. Indicamos un código y la descripción de la serie.
+3. Marcamos la casilla correspondiente si la serie es sin IVA.
+4. Si es necesario, indicamos el % de I.R.P.F. y la cuenta de ventas para contabilidad.
+
+#### Ejercicios:
+1. Abrimos la opción de menú _Área de Facturación > Principal > Ejercicios Fiscales_.
+2. Indicamos un código y la descripción del ejercicio.
+3. Indicamos las fechas de inicio y fin del ejercicio.
+4. Registramos las series que se podrán usar en ese ejercicio.
+
+
+## Fichas de clientes y proveedores
+
+#### Clientes:
+1. Abrimos la opción de menú _Área de Facturación > Principal > Clientes_.
+
+#### Proveedores:
+1. Abrimos la opción de menú _Área de Facturación > Principal > Proveedores_.
+
+
+## Artículos
+
+Podemos registrar todos los artículos que necesitemos abriendo una ficha para cada uno:
+
+1. Abrimos la opción de menú _Área de Facturación > Almacén > Artículos_.
+2. Pulsamos el botón _Insertar Registro_.
+3. Indicamos datos del artículo.
+
+Notas: Es posible hacer una importación masiva de referencias de artículos con el módulo de importación de datos. 
+
+
+## Registrar los datos de la empresa
 
 1. Abrimos la opción de menú _Área de Facturación > Principal > Empresa_.
-2. Sustituimos los datos que aparecen por los de nuestra empresa.
+2. En la pestaña "General" sustituimos los datos que aparecen por los de nuestra empresa.
+3. En la pestaña "Valores por defecto" podemos indicar la divisa, forma de pago, almacén y serie de facturación que se usarán por defecto. También podemos configurar si queremos aplicar recargo de equivalencia, contabilidad integrada, control de stock desde pedidos o permitir referencias obsoletas.
+4. En la pestaña "Conf. local" podemos indicar navegador, cliente de correo y ruta para los documentos temporales (se puede dejar sin configurar).
+
+
+
+
+
+
 
 
 # Cómo crear una factura de venta

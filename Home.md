@@ -18,6 +18,7 @@ Eneboo es una aplicación modular que nos permite añadir funcionalidades sobre 
 * [Cargar módulos y aplicar extensiones](Cargar módulos y aplicar extensiones)
 * [Listado de extensiones disponibles](Listado de extensiones disponibles)
 * [Eneboo-Reports](Eneboo-Reports) (Informes con Jasper Reports)
+* [Importación de datos](Importación de datos)
 
 # Área técnica:
 * [Compilar el motor](Compilar el motor)

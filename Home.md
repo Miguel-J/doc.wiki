@@ -16,7 +16,7 @@ El proyecto Eneboo Standard incluye los módulos de Facturación y Contabilidad 
 Eneboo es una aplicación modular que nos permite añadir funcionalidades sobre la aplicación base:
 
 * [Cargar módulos y aplicar extensiones](Cargar módulos y aplicar extensiones)
-* [Listado de extensiones disponibles](Listado de extensiones disponibles)
+* [Listado de extensiones](Listado de extensiones)
 * [Eneboo-Reports](Eneboo-Reports) (Informes con Jasper Reports)
 * [Importación de datos](Importación de datos)
 

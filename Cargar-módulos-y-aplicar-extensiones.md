@@ -31,14 +31,13 @@ Todos los módulos de eneboo se pueden descargar del GIT oficial: https://github
 
 ## Aplicar extensiones para modificar los módulos de eneboo:
 
-Todos las extensiones de eneboo publicadas se pueden descargar del GIT oficial: https://github.com/eneboo/eneboo-features
+Las extensiones públicas de Eneboo se pueden descargar del GIT oficial:
 
-Las extensiones se pueden aplicar con las _eneboo-tools_, que se pueden instalar de la siguiente manera:
+https://github.com/eneboo/eneboo-features/archive/master.zip
 
-[describir instalacion de las eneboo-tools]
+Las extensiones se aplican a nuestro código usando las utilidades de _eneboo-tools_, que se pueden instalar según se describe en la [guía de instalacion de Eneboo-Tools](EnebooTools#instalación-de-eneboo-tools).
 
-
-Una vez hayamos descargado la extensión que queremos aplicar y tengamos instaladas las eneboo-tools en un sistema GNU/Linux, podremos aplicar extensiones de la siguiente manera:
+Podemos aplicar extensiones usando eneboo-mergetool de la siguiente manera:
 
 `# eneboo-mergetool folder-patch ruta_parche ruta_código ruta_mezcla`
 
@@ -53,4 +52,3 @@ donde:
 * **ruta_código** es la ruta del código sobre el que queremos aplicar la extensión
 
 * **ruta_mezcla** es la ruta donde queremos que nos coloque el nuevo código con la extensión ya aplicada
-

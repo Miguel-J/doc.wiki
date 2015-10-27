@@ -25,7 +25,11 @@ que aparecen en "win32-compile-dependencies".
 ###LIBQT3 obsoleta
 En las nuevas versiones del sistema Debian, las librerías QT3 han sido suprimidas. para solucionarlo añade puedes usar las compilaciones del  [Projecto Tryphon](http://projects.tryphon.eu/blog/2012/10/12/qt3-backport-for-debian-wheezy-and-sid/)
 
-`echo "deb http://debian.tryphon.eu wheezy main" >> /etc/apt/sources; apt-get update; apt-get install  libqt3-mt-dev`
+`echo "deb http://debian.tryphon.eu wheezy main" >> /etc/apt/sources.list`
+
+`apt-get update`
+
+`apt-get install libqt3-mt-dev`
 
 Para MacOSX es posible que se requieran otros paquetes adicionales. Actualmente 
 no tenemos descrito aún el proceso de compilación cruzada para MacOSX.

@@ -42,7 +42,7 @@ El fichero descargado lo descomprimimos y tendremos una carpeta que contiene var
 - carpeta **"patches"**, que contiene otra carpeta con el código necesario para aplicar esa extensión.
 
 
-Las extensiones se aplican usando las utilidades de _eneboo-tools_, que se pueden instalar según se describe en la [guía de instalacion de Eneboo-Tools](EnebooTools#instalación-de-eneboo-tools).
+Las extensiones se aplican usando las utilidades de _eneboo-tools_, que se pueden instalar según se describe en la [guía de instalacion de Eneboo-Tools](EnebooTools).
 
 Podemos aplicar extensiones usando eneboo-mergetool de la siguiente manera:
 

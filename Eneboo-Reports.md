@@ -64,7 +64,9 @@ P.ej. las rutas pueden ser estas:
 
 # 4. Plantillas .jrxml para eneboo-reports:
 
-Consigue reports listos para usar en: https://github.com/eneboo/reports4eneboo-reports
+Consigue plantillas jasper listas para usar en: https://github.com/eneboo/reports4eneboo-reports
+
+Consulta la guía básica para crear o modificar plantillas para eneboo-reports en: https://github.com/eneboo/doc/wiki/Crear-plantillas-Jasper-para-Eneboo-Reports
 
 Para que eneboo-reports pueda localizar la plantilla adecuada para cada informe, tenemos que organizarlas en carpetas siguiendo el siguiente criterio:
 

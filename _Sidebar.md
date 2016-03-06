@@ -15,6 +15,7 @@
 * [Cargar módulos y aplicar extensiones](Cargar módulos y aplicar extensiones)
 * [Listado de extensiones](Listado de extensiones)
 * [Eneboo-Reports](Eneboo-Reports) (Informes con Jasper Reports)
+* [Eneboo-Reports: crear Plantillas .jrxml](Crear plantillas Jasper para Eneboo Reports)
 * [Importación de datos](Importación de datos)
 
 --

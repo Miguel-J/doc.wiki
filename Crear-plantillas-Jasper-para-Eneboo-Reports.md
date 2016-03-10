@@ -11,7 +11,7 @@ Descarga el instalador adecuado para tu sistema operativo desde la web de la com
 
 #2. El entorno de trabajo en Jaspersoft Studio
 
-![-- imagen del entorno trabajo jasperstudio --](https://drive.google.com/open?id=0BzLPyNdYKFr9V2VfOHg5SHd5a28)
+![-- imagen del entorno trabajo jasperstudio --](https://raw.githubusercontent.com/oki4free/eneboo-reports/master/jasperstudio.png)
 
 Como ves en la imagen anterior, el entorno de trabajo se divide en 2 partes:
 

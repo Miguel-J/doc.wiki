@@ -152,7 +152,7 @@ La segunda versión del paquete añade, a las anteriores, las siguientes extensi
 Para empezar a trabajar podemos instalar este paquete de la siguiente forma:
 
 1. Descargar el [paquete de Eneboo Standard]
-    * Primera versión: http://www.eneboo.com/pub/contrib/standard-modules/standard.eneboopkg
+    * Primera versión: http://www.eneboo.org/pub/contrib/standard-modules/standard.eneboopkg
     * Segunda versión: http://www.eneboo.org/pub/contrib/2.4.5.1-rc7/prj0001-standard-2015_06_25.eneboopkg
 
 2. Cargar el paquete de Eneboo Standard (solo disponible con el motor versión dbAdmin):

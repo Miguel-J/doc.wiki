@@ -2,14 +2,49 @@ Eneboo es una aplicación modular. Esto significa que podemos ampliarlo añadien
 
 Actualmente existen módulos para:
 
-- Facturación (compras, ventas, almacen, tesorería, etc.)
-- Contabilidad (contabilidad integrada, modelos fiscales, etc.)
-- CRM (gestión de la relación con los clientes)
-- Colaboracion (proyectos, procesos, gestión documental, etc.)
-- Dirección (analisis de datos)
-- Formacion, Recursos Humanos, Sistema, etc.
+- Área de Facturación:
+  - Módulo Principal de facturacion (clientes, proveedores, etc.)
+  - Módulo Facturación (compras y ventas)
+  - Módulo Informes de facturación
+  - Módulo Almacén
+  - Módulo Tesorería (pagos y cobros de recibos)
+  - Módulo Control de horas
+  - Módulo TPV
 
-Además de los _módulos_, existen _extensiones_ que permiten modificar el comportamiento estandar de los módulos o añadir nuevas funciones.
+- Área de Contabilidad:
+  - Módulo Principal de contabilidad (asientos, cuentas, subcuentas, etc.)
+  - Módulo Informes de contabilidad (libros diario y mayor, balances, etc.)
+  - Módulo Modelos fiscales
+
+- Área de CRM (relación con los clientes):
+  - Módulo Principal de CRM
+  - Módulo Informes de CRM
+  - Módulo Marketing
+
+- Área de Colaboración:
+  - Módulo Producción
+  - Módulo Proyectos
+  - Módulo Procesos
+  - Módulo Gestión documental
+
+- Área de Dirección:
+  - Módulo de analisis de datos
+
+- Módulo de Formación:
+  - Módulo Principal de Formación
+
+- Módulo de Recursos Humanos
+  - Módulo Principal de RRHH
+
+- Área de Sistema
+  - Módulo de Control de acceso (listas ACL)
+  - Módulo de Importación de datos
+
+
+
+Además de los _módulos_, existen _extensiones_ que permiten modificar el comportamiento estandar de los módulos o añadir nuevas funciones:
+
+- [Listado de extensiones](Listado de extensiones)
 
 ## Cargar módulos en Eneboo:
 
